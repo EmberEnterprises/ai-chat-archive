@@ -1,1 +1,4 @@
 id,date,source,title,topic,tags,status,file
+chat-20260409-01,2026-04-09,other,Batch 001 memory export overview,memory-archive,"other;archive;planning;p1",open,10-cleaned/2026-04-09-other-batch-001-memory-overview.md
+chat-20260409-02,2026-04-09,other,Batch 001 project inventory,project-metadata,"other;archive;planning;p1",open,10-cleaned/2026-04-09-other-batch-001-project-inventory.md
+chat-20260409-03,2026-04-09,other,Batch 001 user profile metadata,account-metadata,"other;archive;operations;p2",open,10-cleaned/2026-04-09-other-batch-001-user-profile.md
